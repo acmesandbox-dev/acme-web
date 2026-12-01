@@ -1,0 +1,4 @@
+# Default owners for everything in the repo
+*            @acmesandbox-dev/acme-platform
+/src/        @acmesandbox-dev/acme-platform
+/.github/    @acmesandbox-dev/acme-security
